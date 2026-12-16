@@ -14,7 +14,7 @@ redirect_from:
 
 <div class="cv-body" markdown="1">
   
-I’m a Senior Specialist in LG’s CTO organization, where I work on SoC research and development. I received my Ph.D. in Electronic and Electrical Engineering from Ewha Womans University in 2026, advised by Professor Ji-Hoon Kim.
+I’m a Specialist in LG’s CTO Division, where I work on SoC research and development. I received my Ph.D. in Electronic and Electrical Engineering from Ewha Womans University in 2026, advised by Professor Ji-Hoon Kim.
 
 My research focuses on computer architecture for data-intensive workloads, especially vector search acceleration and processing-in-memory (PIM). My recent work includes HBM-PIM for vector similarity search and Intel’s In-Memory Analytics Accelerator for filtered graph search.
 
@@ -34,7 +34,7 @@ My research focuses on computer architecture for data-intensive workloads, espec
 
 <h1 id="experience" style="text-align: center;">Professional Experience</h1>
 
-**Senior Specialist**, SoC Research & Development, *LG CTO organization* — *Seocho, Seoul, South Korea*  
+**Specialist**, SoC Research & Development, *LG CTO Division* — *Seocho, Seoul, South Korea*  
 2026–present
 
 **Research / Development Intern**, Acceleration Team, *D.notitia* — *Seoul, Korea*  
