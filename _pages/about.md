@@ -22,15 +22,6 @@ My research focuses on computer architecture for data-intensive workloads, espec
 
 ---
 
-<h1 id="selected-publications" style="text-align: center;">Selected Publications</h1>
-
-- Jaeyoung Kang, **Sujin Kim**, Hyunji Kim, Houxiang Ji, Ji-Hoon Kim, and Nam Sung Kim. [“UPS: Unlocking On-Chip Analytics Accelerator for Memory-Efficient Filtered Proximity Graph Search”](https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference/), **HPCA 2027 (accepted)**.
-- Nahyeon Kim, **Sujin Kim** (equal contribution with Nahyeon Kim), Min Jung, Haechannuri Noh, and Ji-Hoon Kim. [“Hardware-software Co-design for Vector Similarity Search on HBM-PIM”](https://doi.org/10.5573/JSTS.2025.25.6.662), **JSTS 2025**.
-
-[More publications and achievements](#achievement)
-
----
-
 <h1 id="education" style="text-align: center;">Education</h1>
 
 **Ewha Womans University** — *Ph.D. in Electronic and Electrical Engineering (combined M.S./Ph.D. program)*  
@@ -130,9 +121,13 @@ Korean (Native), English (Professional working proficiency), Japanese (Professio
 
 ---
 
-<h1 id="achievement" style="text-align: center;">Publications &amp; Achievements</h1>
+<h1 id="achievement" style="text-align: center;">Publications</h1>
+
+Jaeyoung Kang, **Sujin Kim**, Hyunji Kim, Houxiang Ji, Ji-Hoon Kim, and Nam Sung Kim. [“UPS: Unlocking On-Chip Analytics Accelerator for Memory-Efficient Filtered Proximity Graph Search”](https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference/), HPCA 2027 (accepted).
 
 Ji Soo Kim, Hannah Yang, **Sujin Kim**, and Ji-Hoon Kim. [“A Scalable Dual-Input/Output Heap-Based Top-K Unit for Vector Search Accelerators”](https://doi.org/10.1109/ISCAS66217.2026.11562482), ISCAS 2026.
+
+Nahyeon Kim, **Sujin Kim** (equal contribution with Nahyeon Kim), Min Jung, Haechannuri Noh, and Ji-Hoon Kim. [“Hardware-software Co-design for Vector Similarity Search on HBM-PIM”](https://doi.org/10.5573/JSTS.2025.25.6.662), JSTS 2025.
 
 Nahyeon Kim, **Sujin Kim**, Haechannuri Noh, Min Jung, Huijin Roh and Ji-Hoon Kim. “Optimizing Similarity Calculations in Processing-In-Memory: A Simulation Approach”, ICEIC 2025
 
@@ -147,6 +142,8 @@ Whijin Kim, Jihye Lee, **Sujin Kim**, Ji-Hoon Kim. “Multi-Mode Transprecision 
 **Sujin Kim**, Hoyong Sung, Sohyeon Kim, Minkyu Je, Ji-Hoon Kim. “ML-Based Humidity and Temperature Calibration System for Heterogeneous MOx Sensor Array in ppm-Level BTEX Monitoring”, ISCAS 2021
 
 Jungmin Kwon, Sunwoo Cho, **Sujin Kim**, Yoonji Park, Hyunggon Park. “Implementation of network coding algorithm for single queue with single memory devices”, ICUFN 2017
+
+### Patents
 
 **[KR-PATENT]** ML-Based Humidity and Temperature Calibration System for Heterogeneous MOx Sensor Array in ppm-Level BTEX Monitoring  
 **[KR-PATENT]** In-Memory accelerator supporting multiple operation modes for vector database and operation method of the in-memory accelerator
