@@ -14,23 +14,18 @@ redirect_from:
 
 <div class="cv-body" markdown="1">
   
-Hi there! I am a Ph.D. student in the Department of Electronic and Electrical Engineering at Ewha Womans University, under the supervision of Professor Ji-Hoon Kim.
+I’m a Senior Specialist in SoC engineering at LG. I received my Ph.D. in Electronic and Electrical Engineering from Ewha Womans University in 2026, advised by Professor Ji-Hoon Kim.
 
-My research centers on developing hardware-driven solutions for energy-efficient, high-performance neural network acceleration, with a particular focus on in-memory processing techniques for large-scale models.
+My research focuses on computer architecture for data-intensive workloads, especially vector search acceleration and processing-in-memory (PIM). My recent work includes HBM-PIM for vector similarity search and Intel’s In-Memory Analytics Accelerator for filtered graph search.
 
-I bring extensive experience in designing and training deep neural networks, as well as translating these concepts into chip-level implementations. Drawing on my background in system-on-chip (SoC) design, I am currently working to optimize the balance between performance and power consumption in next-generation AI hardware. My ultimate goal is to become a leading expert in energy-efficient computing architectures, bridging cutting-edge research and real-world applications in hardware acceleration.
-
-Visit my **Research/Project** section to learn more about my ongoing work and explore how I’m tackling some of the most pressing challenges in AI hardware.
-
-📧 sujin.k {at} ewha {dot} ac {dot} kr  
-🔗 [Digital System Architecture Lab (DSAL)](https://dsa.hanyang.ac.kr)
+[LinkedIn](https://www.linkedin.com/in/puellathecoco/) · [GitHub](https://github.com/puellacoco)
 
 ---
 
 <h1 id="education" style="text-align: center;">Education</h1>
 
-**Ewha Womans University** — *Combined M.S. & Ph.D. Course of Electronic and Electrical Engineering*  
-2020–2026 (Expected)
+**Ewha Womans University** — *Ph.D. in Electronic and Electrical Engineering (combined M.S./Ph.D. program)*\
+2020–2026
 
 **Ewha Womans University** — *Bachelor of Electronic and Electrical Engineering*  
 2014–2019
@@ -38,6 +33,9 @@ Visit my **Research/Project** section to learn more about my ongoing work and ex
 ---
 
 <h1 id="experience" style="text-align: center;">Professional Experience</h1>
+
+**Senior Specialist**, SoC Engineering, *LG*\
+2026–present
 
 **Research / Development Intern**, Acceleration Team, *D.notitia* — *Seoul, Korea*  
 Oct 2023 – Aug 2024  
@@ -67,10 +65,11 @@ Jan 2015 – May 2015
 
 <h1 id="projects" style="text-align: center;">Research / Project</h1>
 
-**Vector Search Algorithm for Filtering and its Acceleration** (2024 – current)
+**Filtered Vector Search and Hardware Acceleration**\
+Accelerating filtered graph search with Intel’s In-Memory Analytics Accelerator (UPS, HPCA 2027).
 
-**Memory-Centric Architecture Using the Reconfigurable PIM Devices** (2023 – current)  
-Project leading student. Domain-specific PIM architecture, C++-based PIM simulator development (Integrable with gem5)
+**Memory-Centric Architecture Using Reconfigurable PIM Devices**\
+Led student research on domain-specific PIM architectures and developed a C++ PIM simulator designed to integrate with gem5.
 
 **SK Hynix–Ewha Womans University Cooperation Project** (Sep 2021 – Sep 2022)  
 Project leading student. Reconfigurable System, functional safety (*28nm taped-out*)
@@ -122,7 +121,13 @@ Korean (Native), English (Professional working proficiency), Japanese (Professio
 
 ---
 
-<h1 id="achievement" style="text-align: center;">Achievement</h1>
+<h1 id="achievement" style="text-align: center;">Publications &amp; Achievements</h1>
+
+Jaeyoung Kang, **Sujin Kim**, Hyunji Kim, Houxiang Ji, Ji-Hoon Kim, and Nam Sung Kim. [“UPS: Unlocking On-Chip Analytics Accelerator for Memory-Efficient Filtered Proximity Graph Search”](https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference/), HPCA 2027 (accepted).
+
+Ji Soo Kim, Hannah Yang, **Sujin Kim**, and Ji-Hoon Kim. [“A Scalable Dual-Input/Output Heap-Based Top-K Unit for Vector Search Accelerators”](https://doi.org/10.1109/ISCAS66217.2026.11562482), ISCAS 2026.
+
+Nahyeon Kim, **Sujin Kim** (equal contribution with Nahyeon Kim), Min Jung, Haechannuri Noh, and Ji-Hoon Kim. [“Hardware-software Co-design for Vector Similarity Search on HBM-PIM”](https://doi.org/10.5573/JSTS.2025.25.6.662), JSTS 2025.
 
 Nahyeon Kim, **Sujin Kim**, Haechannuri Noh, Min Jung, Huijin Roh and Ji-Hoon Kim. “Optimizing Similarity Calculations in Processing-In-Memory: A Simulation Approach”, ICEIC 2025
 

@@ -26,11 +26,11 @@ author:
   avatar           : "profile.png"
   name             : "Sujin Kim"
   # pronouns         : # example: "she/her"  
-  bio              : "Phd candidate at DSAL"
+  bio              : "Senior Specialist, SoC Engineering"
   location         : "Seoul, KR"
-  employer         : "DSAL(HYU)"
+  employer         : "LG"
   uri              : # URL
-  email            : "sujin.k@ewha.ac.kr" 
+  email            :
 
   # Academic websites
   academia         : # "https://dsa.hanyang.ac.kr/"
