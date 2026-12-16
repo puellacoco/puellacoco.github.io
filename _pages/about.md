@@ -24,7 +24,7 @@ My research focuses on computer architecture for data-intensive workloads, espec
 
 <h1 id="education" style="text-align: center;">Education</h1>
 
-**Ewha Womans University** — *Ph.D. in Electronic and Electrical Engineering (combined M.S./Ph.D. program)*\
+**Ewha Womans University** — *Ph.D. in Electronic and Electrical Engineering (combined M.S./Ph.D. program)*  
 2020–2026
 
 **Ewha Womans University** — *Bachelor of Electronic and Electrical Engineering*  
@@ -34,7 +34,7 @@ My research focuses on computer architecture for data-intensive workloads, espec
 
 <h1 id="experience" style="text-align: center;">Professional Experience</h1>
 
-**Senior Specialist**, SoC Engineering, *LG*\
+**Senior Specialist**, SoC Engineering, *LG*  
 2026–present
 
 **Research / Development Intern**, Acceleration Team, *D.notitia* — *Seoul, Korea*  
@@ -65,10 +65,10 @@ Jan 2015 – May 2015
 
 <h1 id="projects" style="text-align: center;">Research / Project</h1>
 
-**Filtered Vector Search and Hardware Acceleration**\
+**Filtered Vector Search and Hardware Acceleration**  
 Accelerating filtered graph search with Intel’s In-Memory Analytics Accelerator (UPS, HPCA 2027).
 
-**Memory-Centric Architecture Using Reconfigurable PIM Devices**\
+**Memory-Centric Architecture Using Reconfigurable PIM Devices**  
 Led student research on domain-specific PIM architectures and developed a C++ PIM simulator designed to integrate with gem5.
 
 **SK Hynix–Ewha Womans University Cooperation Project** (Sep 2021 – Sep 2022)  
