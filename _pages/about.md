@@ -43,7 +43,7 @@ My research focuses on computer architecture for data-intensive workloads, espec
 
 <h1 id="experience" style="text-align: center;">Professional Experience</h1>
 
-**Senior Specialist**, SoC Research & Development, *LG CTO organization*  
+**Senior Specialist**, SoC Research & Development, *LG CTO organization* — *Seocho, Seoul, South Korea*  
 2026–present
 
 **Research / Development Intern**, Acceleration Team, *D.notitia* — *Seoul, Korea*  
