@@ -148,6 +148,12 @@ Jungmin Kwon, Sunwoo Cho, **Sujin Kim**, Yoonji Park, Hyunggon Park. “Implemen
 
 ---
 
+<h1 id="academic-service" style="text-align: center;">Academic Service</h1>
+
+**Peer Reviewer:** *ETRI Journal*; IEEE International Symposium on Circuits and Systems (ISCAS).
+
+---
+
 <h1 style="text-align: center;">Extracurricular activities</h1>
 
 2018 — Gap year in Japan (Tokyo)
