@@ -14,11 +14,20 @@ redirect_from:
 
 <div class="cv-body" markdown="1">
   
-I’m a Senior Specialist in SoC engineering at LG. I received my Ph.D. in Electronic and Electrical Engineering from Ewha Womans University in 2026, advised by Professor Ji-Hoon Kim.
+I’m a Senior Specialist in LG’s CTO organization, where I work on SoC research and development. I received my Ph.D. in Electronic and Electrical Engineering from Ewha Womans University in 2026, advised by Professor Ji-Hoon Kim.
 
 My research focuses on computer architecture for data-intensive workloads, especially vector search acceleration and processing-in-memory (PIM). My recent work includes HBM-PIM for vector similarity search and Intel’s In-Memory Analytics Accelerator for filtered graph search.
 
 [LinkedIn](https://www.linkedin.com/in/puellathecoco/) · [GitHub](https://github.com/puellacoco)
+
+---
+
+<h1 id="selected-publications" style="text-align: center;">Selected Publications</h1>
+
+- Jaeyoung Kang, **Sujin Kim**, Hyunji Kim, Houxiang Ji, Ji-Hoon Kim, and Nam Sung Kim. [“UPS: Unlocking On-Chip Analytics Accelerator for Memory-Efficient Filtered Proximity Graph Search”](https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference/), **HPCA 2027 (accepted)**.
+- Nahyeon Kim, **Sujin Kim** (equal contribution with Nahyeon Kim), Min Jung, Haechannuri Noh, and Ji-Hoon Kim. [“Hardware-software Co-design for Vector Similarity Search on HBM-PIM”](https://doi.org/10.5573/JSTS.2025.25.6.662), **JSTS 2025**.
+
+[More publications and achievements](#achievement)
 
 ---
 
@@ -34,7 +43,7 @@ My research focuses on computer architecture for data-intensive workloads, espec
 
 <h1 id="experience" style="text-align: center;">Professional Experience</h1>
 
-**Senior Specialist**, SoC Engineering, *LG*  
+**Senior Specialist**, SoC Research & Development, *LG CTO organization*  
 2026–present
 
 **Research / Development Intern**, Acceleration Team, *D.notitia* — *Seoul, Korea*  
@@ -123,11 +132,7 @@ Korean (Native), English (Professional working proficiency), Japanese (Professio
 
 <h1 id="achievement" style="text-align: center;">Publications &amp; Achievements</h1>
 
-Jaeyoung Kang, **Sujin Kim**, Hyunji Kim, Houxiang Ji, Ji-Hoon Kim, and Nam Sung Kim. [“UPS: Unlocking On-Chip Analytics Accelerator for Memory-Efficient Filtered Proximity Graph Search”](https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference/), HPCA 2027 (accepted).
-
 Ji Soo Kim, Hannah Yang, **Sujin Kim**, and Ji-Hoon Kim. [“A Scalable Dual-Input/Output Heap-Based Top-K Unit for Vector Search Accelerators”](https://doi.org/10.1109/ISCAS66217.2026.11562482), ISCAS 2026.
-
-Nahyeon Kim, **Sujin Kim** (equal contribution with Nahyeon Kim), Min Jung, Haechannuri Noh, and Ji-Hoon Kim. [“Hardware-software Co-design for Vector Similarity Search on HBM-PIM”](https://doi.org/10.5573/JSTS.2025.25.6.662), JSTS 2025.
 
 Nahyeon Kim, **Sujin Kim**, Haechannuri Noh, Min Jung, Huijin Roh and Ji-Hoon Kim. “Optimizing Similarity Calculations in Processing-In-Memory: A Simulation Approach”, ICEIC 2025
 
